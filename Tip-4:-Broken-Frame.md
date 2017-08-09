@@ -7,3 +7,5 @@ In the capture process with v4l2 first you request a number of buffer (mine is 8
 
 It looks like this problem happens when all the buffer are filled and not read and processed by app yet .
 this only happens in the zero memory copy and during the rendering time, I solved this problem with eliminating the frame every time that application sense there is no empty buffer. (if VIDIOC_DQBUF time is less than a certain time that frame is eliminated)    
+
+**result:** In the zero memory copy method the programmer is responsible to some how guarantee **that v4l2 and gpu are not accessing same buffer at the same time **
