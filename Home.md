@@ -29,7 +29,7 @@ for NV12 format
 
 while application is running,
 
-press y to show only the y portion (luminance)
+**press y** to show only the y portion (luminance)
 
 press u to show only the u portion (cb-chrominance)
 
