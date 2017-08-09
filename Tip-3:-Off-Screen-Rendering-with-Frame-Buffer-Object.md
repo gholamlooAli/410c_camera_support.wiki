@@ -3,7 +3,8 @@ There are times that you don't want to render your frame to display and need to 
 
 In opengl the default frame-buffer is 0 which means render to display if you change it then it will be rendered in that buffer which has a texture.
 
-In my app the Image Processing is devided to 2 step in 2 separate fragment shader:
+In my app the Image Processing is divided in 2 step and in 2 separate fragment shader:
+
 1- the first f.shader is responsible to read the yuv frame and convert it rgb frame and store it to another texture  
 
 2- the second f.shader reads the rgb texture and does the image processing
