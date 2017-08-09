@@ -31,6 +31,14 @@ while application is running,
 
 **press y** to show only the y portion (luminance)
 
-press u to show only the u portion (cb-chrominance)
+**press u** to show only the u portion (cb-chrominance)
 
-press v to show only the v portion (cr-chrominance)
+**press v** to show only the v portion (cr-chrominance)
+
+**press r** to show only the red color
+
+**press g** to show only the green color
+
+**press b** to show only the blue color
+
+**press c** to show all colors
