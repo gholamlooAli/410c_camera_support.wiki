@@ -25,7 +25,7 @@ for direct dump
 ## ./capture -d /dev/video3 -s /dev/v4l-subdev10 -v 3   
 for NV12 format
 
-##Image Processing Commands:
+## Image Processing Commands:
 
 while application is running,
 
