@@ -20,10 +20,14 @@ you can run the app in 2 mode :
 2- NV12 format - Here the image is processed by CMSS (qualcomm camera module sub system) inside the soc and the final frame is in the NV12 format and can be cropped or scaled by the topology defined in the media-ctl command 
 
 Applicatiion can be launched by :
-## ./capture -d /dev/video0 -s /dev/v4l-subdev10 -v 3   
+
+
+## ./capture -d /dev/video0 -s /dev/v4l-subdev10 -v 3
 for direct dump
-## ./capture -d /dev/video3 -s /dev/v4l-subdev10 -v 3   
-for NV12 format
+
+
+## ./capture -d /dev/video3 -s /dev/v4l-subdev10 -v 3
+for NV12 format (the only difference is video0 or video3)
 
 ## Image Processing Commands:
 
