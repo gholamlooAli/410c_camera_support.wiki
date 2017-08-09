@@ -26,4 +26,6 @@ The code could be something likethis:
 	
 ## NOTE:
 
-To use this method we need a DMA BUFFER fd (FILE DESCRIPTOR) that shows the location of the memory mapped area for every frame buffer (needs several cup of coffee and hours of reading , a little bit fun, as always there is no free lunch :(
+To use this method we need a DMA BUFFER fd (FILE DESCRIPTOR) that shows the location of the memory mapped area for every frame buffer (needs several cup of coffee and hours of reading and may be scratching head , a little bit fun, as always there is no free lunch :(
+
+there is a github egl_dma_buf hosted by Rob clark which I used to understand it , might help you too.
