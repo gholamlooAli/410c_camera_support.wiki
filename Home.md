@@ -18,3 +18,5 @@ you can run the app in 2 mode :
 1- Direct Dump - In this mode there is no image processing by snapdragon Soc and any frame from camera directly goes to memory and can be used, in this mode the format of the image is UYVY and res. =1920 x 1080 (which is a cropped image from original image)
 
 2- NV12 format - Here the image is processed by CMSS (qualcomm camera module sub system) inside the soc and the final frame is in the NV12 format and can be cropped or scaled by the topology defined in the media-ctl command 
+
+Applicatiion can be launched by ## ./capture -d /dev/video0 -s /dev/v4l-subdev10 -v 3
