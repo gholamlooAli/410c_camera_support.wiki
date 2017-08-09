@@ -6,3 +6,5 @@ the board has been tested in 2 mode:
 2- nv12 format mode
 In this journey I have encountered different subject that I'm trying to share which might help anybody who wants to use this
 board.   
+
+First thing first:
