@@ -2,8 +2,8 @@ In the journey of this app I observed some times the frame on the screen is brok
 
 but more important than name was the reason, after few hours of struggling and debugging I noticed that this problem related to Queuing and dequeuing v4l2 buffer.
 
-In the capture process with v4l2 first you request a number of buffer (mine is 8) then queue them means we give those buffer to v4l2 to fill them, now those buffer are filled by frames and are dequeued by v4l2 means ready to be used by application.
- then application reads buffer and queue them and so on.
+In the capture process with v4l2 first you request a number of buffer (mine is 8) then queue them means we give those buffer to v4l2 to fill them, once those buffer are filled by data are dequeued by v4l2 means ready to be used by application.
+ then application reads buffer and queue them again and so on.
 
 It looks like this problem happens when all the buffer are filled and not read and processed by app yet .
-this only happens in the zero memory copy and during the rendering time, I solved this problem with eliminating the frame every time that application sense there is no empty buffer. (if VIDIOC_DQBUF time is less than a certain time that frame is elimicated)    
+this only happens in the zero memory copy and during the rendering time, I solved this problem with eliminating the frame every time that application sense there is no empty buffer. (if VIDIOC_DQBUF time is less than a certain time that frame is eliminated)    
