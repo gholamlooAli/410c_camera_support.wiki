@@ -34,4 +34,4 @@ there is a github egl_dma_buf hosted by Rob clark which I used to understand it 
 In the launch time if you Enter the **keyword -e 1** the app uses glTexSubImage2D() and copies every frame to gpu memory
 anything else it uses EGLImage texture
 
-**note:**while running in the terminal window you can see the number of frame rendered per second
+**note:** while running in the terminal window you can see the number of frame rendered per second
