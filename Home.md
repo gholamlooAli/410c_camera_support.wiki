@@ -46,3 +46,7 @@ while application is running,
 **press b** to show only the blue color
 
 **press c** to show all colors
+
+**press s** to apply **soble filter for edge detection**
+
+**press q   to quit ** 
