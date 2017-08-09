@@ -24,3 +24,13 @@ Applicatiion can be launched by :
 for direct dump
 ## ./capture -d /dev/video3 -s /dev/v4l-subdev10 -v 3   
 for NV12 format
+
+##Image Processing Commands:
+
+while application is running,
+
+press y to show only the y portion (luminance)
+
+press u to show only the u portion (cb-chrominance)
+
+press v to show only the v portion (cr-chrominance)
