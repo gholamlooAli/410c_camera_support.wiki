@@ -1,0 +1,1 @@
+There are times that you don't want to render your frame to display
