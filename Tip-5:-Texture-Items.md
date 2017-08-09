@@ -1,4 +1,4 @@
-In the opengl fragment shaders there are some cases that you need to access more than one texture (like NV12 picture format that you have 2 separate texture 1 for y and 1 for uv)
+In the opengl fragment shaders there are some cases that you need to access more than one texture (like NV12 picture format that you have 2 separate texture, 1 for y and 1 for uv)
 
 In such cases you can use texture items to define more than one , the steps is as below:
 
