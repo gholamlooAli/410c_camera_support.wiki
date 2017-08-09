@@ -1,18 +1,16 @@
-During the development I faced to a bunch of very intersting subjects that worth to mention.
- 1- glTexImage2D() and glTexSubImage2D() are two commands to load a frame from cpu to gpu memory , these two are very expensive in time (it could take from 10 msec for small frame and up to 50 msec for large) and make it impossible for real time image processing.
-**One of The solution** in the embedded system which share memory for cpu and gpu is to use zero copy method 
+## During the development I faced to a bunch of very intersting subjects that worth to mention.
+ 
+1- **glTexImage2D() and glTexSubImage2D()** are two commands to load a frame from cpu to gpu memory , **these two are very expensive in time consuming** (it could take from 10 msec for small frame and up to 50 msec for large) and make it impossible for real time image processing.
+
+**One of The solution** in the embedded system which share memory for cpu and gpu is to use **zero copy method** 
 
 In zero copy method we don't copy the frame from mapped area and just make an EGLImage  using that area 
-the code is like:
-static EGLImageKHR create_image(unsigned w, unsigned h, unsigned offset, int myfd)
-{
+
+The code could be something likethis:
+
 	unsigned stride = ALIGN(w, 32)*4;
-	EGLImageKHR img;
-	// Bind to extensions
-	eglCreateImageKHR = (PFNEGLCREATEIMAGEKHRPROC) eglGetProcAddress("eglCreateImageKHR");
-	eglDestroyImageKHR = (PFNEGLDESTROYIMAGEKHRPROC) eglGetProcAddress("eglDestroyImageKHR");
-	glEGLImageTargetTexture2DOES = (PFNGLEGLIMAGETARGETTEXTURE2DOESPROC) 
-        eglGetProcAddress("glEGLImageTargetTexture2DOES");
+	
+        EGLImageKHR img;
 	  
 	EGLint attr[] = {
 		EGL_WIDTH, w,
@@ -26,4 +24,6 @@ static EGLImageKHR create_image(unsigned w, unsigned h, unsigned offset, int myf
 	};
 	return  eglCreateImageKHR(eglGetCurrentDisplay(), EGL_NO_CONTEXT, EGL_LINUX_DMA_BUF_EXT, (EGLClientBuffer)NULL, attr);
 	
-}
+## NOTE:
+
+To use this method we need a DMA BUFFER fd (FILE DESCRIPTOR) that shows the location of the memory mapped area for every frame buffer (needs several cup of coffee and hours of reading , a little bit fun, as always there is no free lunch :(
