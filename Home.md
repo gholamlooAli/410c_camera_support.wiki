@@ -11,3 +11,8 @@ board.
 In this project I used the debian release 17.06 build #252 ,as it's mentioned in the 96boards website in the debian image 
 the camera is disabled and all I had to do was to make a small correction on the Device Tree File (enable camera) and re complile and rebuild the image . (every step is clearly in the 96boards web site . piece of cake :) ).
 Forgot to say I used 2 camera board one from D3 and another from AIStar vision, both working fine and did not notice any problem.
+
+## How to Run the application:
+you can run the app in 2 mode :
+1- Direct Dump - In this mode there is no image processing by snapdragon Soc and any frame from camera directly goes to memory and can be used, in this mode the format of the image is UYVY and res. =1920 x 1080 (which is a cropped image from original image)
+2- NV12 format - Here the image is processed by CMSS (qualcomm camera module sub system) inside the soc and the final frame is in the NV12 format and can be cropped or scaled by the topology defined in the media-ctl command 
